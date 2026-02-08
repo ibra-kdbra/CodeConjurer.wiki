@@ -1,5 +1,3 @@
-# Contributing
-
 Thank you for your interest in contributing to CodeConjurer! This guide will help you get started.
 
 ## 📋 Ways to Contribute
